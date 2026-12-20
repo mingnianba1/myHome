@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="24" fill="url(#g)"/>
+  <circle cx="200" cy="142" r="76" fill="#f0fdfa"/>
+  <circle cx="200" cy="142" r="58" fill="#dc2626" opacity="0.85"/>
+  <circle cx="185" cy="135" r="14" fill="#4ade80"/>
+  <circle cx="215" cy="150" r="12" fill="#fde047"/>
+  <text x="200" y="262" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="24" font-weight="700">开胃凉菜</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#92400e"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="24" fill="url(#g)"/>
+  <ellipse cx="200" cy="156" rx="82" ry="52" fill="#fef3c7"/>
+  <ellipse cx="200" cy="150" rx="68" ry="38" fill="#f59e0b"/>
+  <path d="M175 96 Q180 78 175 68 M200 92 Q205 74 200 62 M225 96 Q230 78 225 68" stroke="#fef3c7" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <text x="200" y="262" text-anchor="middle" fill="#fffbeb" font-family="sans-serif" font-size="24" font-weight="700">老火靓汤</text>
+</svg>

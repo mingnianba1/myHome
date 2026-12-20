@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c2410c"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="24" fill="url(#g)"/>
+  <circle cx="200" cy="142" r="76" fill="#fff7ed"/>
+  <circle cx="200" cy="142" r="58" fill="#ea580c"/>
+  <circle cx="184" cy="136" r="12" fill="#22c55e"/>
+  <circle cx="216" cy="136" r="12" fill="#ef4444"/>
+  <circle cx="200" cy="160" r="14" fill="#fde047"/>
+  <text x="200" y="262" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="24" font-weight="700">现炒热菜</text>
+</svg>

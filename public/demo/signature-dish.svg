@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#991b1b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="24" fill="url(#g)"/>
+  <circle cx="200" cy="142" r="78" fill="#fef3c7" opacity="0.95"/>
+  <circle cx="200" cy="142" r="62" fill="#b91c1c"/>
+  <circle cx="182" cy="128" r="14" fill="#f59e0b"/>
+  <circle cx="218" cy="134" r="16" fill="#dc2626"/>
+  <circle cx="198" cy="160" r="15" fill="#fbbf24"/>
+  <text x="200" y="262" text-anchor="middle" fill="#fffbeb" font-family="sans-serif" font-size="24" font-weight="700">招牌硬菜</text>
+</svg>
